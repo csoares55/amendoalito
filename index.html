@@ -355,7 +355,7 @@ async function buildReport(){
       else body=`<div class="r-f r-m">Sem trabalho nesta tarefa esta semana, por isso não há previsão de conclusão.</div>`;
       cards.push(`<div class="r-card"><div class="r-ch"><b>${esc(t.name)}</b>${head}</div>${bar}${body}</div>`)});
     nx=`<h2>Previsão para a semana seguinte</h2>`+(cards.join("")||`<p class="r-m">Sem tarefas por concluir.</p>`)}
-  c.innerHTML=`<div class="r-top"><h1>Relatório semanal das vinhas</h1><div class="r-per">Semana de ${dm(s)} a ${dm(last,1)}</div></div>
+  c.innerHTML=`<div class="r-top"><h1>Relatório semanal amendoal</h1><div class="r-per">Semana de ${dm(s)} a ${dm(last,1)}</div></div>
 <div class="r-kpis"><div class="r-k"><b>${f2(tha/10)} ha</b><span>concluídos na semana</span></div><div class="r-k"><b>${tsec}</b><span>sectores concluídos</span></div><div class="r-k"><b>${ids.length}</b><span>tarefas com trabalho feito</span></div></div>
 <h2>Trabalhos realizados esta semana</h2>`+(s1||`<p class="r-m">Sem trabalhos concluídos nesta semana.</p>`)+nx+
 `<div class="r-foot">${cur?"A percentagem é calculada por hectares, sobre os sectores atribuídos a cada tarefa. A previsão assume as mesmas pessoas e o mesmo ritmo desta semana, a trabalhar de segunda a sexta (não considera feriados nem o tempo).":"Semana anterior: mostra a área feita por pessoa. A percentagem e a previsão só existem para a semana atual."} A área por pessoa conta quem marcou cada sector como feito.</div>`;
